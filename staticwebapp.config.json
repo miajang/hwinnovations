@@ -1,0 +1,6 @@
+{
+  "routes": [
+    { "route": "/solutions.html", "redirect": "/services.html", "statusCode": 301 },
+    { "route": "/solutions", "redirect": "/services.html", "statusCode": 301 }
+  ]
+}
