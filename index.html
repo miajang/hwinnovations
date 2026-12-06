@@ -462,8 +462,11 @@ h1, h2, h3 { text-wrap: balance; }
 @media (min-width: 900px) { .cta p { white-space: nowrap; max-width: none; } }
 /* Phones: the closing-banner lines run behind the copy, so soften them there */
 @media (max-width: 768px) { .cta .hero-waves { opacity: .45; } }
-/* Portrait tablets (iPad): 85vh leaves a tall empty hero, so cap it just below the text and artwork */
-@media (min-width: 600px) and (min-height: 900px) and (orientation: portrait) { section.hero.hero-inner { min-height: 560px; } }
+/* Phones and portrait tablets: hero hugs its text; 96px under the last line (a bit more than the ~64-72px above the label, so the text reads optically centred) */
+@media (max-width: 768px), (min-width: 600px) and (min-height: 900px) and (orientation: portrait) {
+  section.hero.hero-inner { min-height: 0; padding-bottom: 96px; }
+  section.hero.hero-inner .hero-content > :last-child { margin-bottom: 0; }
+}
 </style>
 </head>
 <body>
