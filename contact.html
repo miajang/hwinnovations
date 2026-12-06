@@ -418,8 +418,8 @@ h1, h2, h3 { text-wrap: balance; }
   .footer p { margin: 0; }
   .footer p + p::before { content: "\00B7"; margin-right: 24px; opacity: .6; }
 }
-/* Portrait tablets (iPad): 85vh leaves a tall empty hero, so cap it at the laptop height (85% of 800px) */
-@media (min-width: 600px) and (min-height: 900px) and (orientation: portrait) { section.hero.hero-inner { min-height: 680px; } }
+/* Portrait tablets (iPad): 85vh leaves a tall empty hero, so cap it just below the text and artwork */
+@media (min-width: 600px) and (min-height: 900px) and (orientation: portrait) { section.hero.hero-inner { min-height: 560px; } }
 </style>
 
 </head>
