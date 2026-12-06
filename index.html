@@ -461,6 +461,8 @@ h1, h2, h3 { text-wrap: balance; }
 @media (min-width: 900px) { .cta p { white-space: nowrap; max-width: none; } }
 /* Phones: the closing-banner lines run behind the copy, so soften them there */
 @media (max-width: 768px) { .cta .hero-waves { opacity: .45; } }
+/* Portrait tablets (iPad): 85vh leaves a tall empty hero, so cap it at the laptop height (85% of 800px) */
+@media (min-width: 600px) and (min-height: 900px) and (orientation: portrait) { section.hero.hero-inner { min-height: 680px; } }
 </style>
 </head>
 <body>
